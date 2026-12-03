@@ -27,6 +27,6 @@
  "homepage": "https://github.com/IlyaSemenov/node-isomorphic-data#readme",
  "devDependencies": {
   "babel-preset-stage-0": "^6.24.1",
-  "backpack-core": "^0.4.2"
+  "backpack-core": "^0.8.4"
  }
 }
